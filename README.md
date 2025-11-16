@@ -2,7 +2,7 @@
 
 [![Android](https://img.shields.io/badge/Android-10.0%2B-green.svg)](https://developer.android.com)
 [![Shizuku](https://img.shields.io/badge/Shizuku-v11%2B-blue.svg)](https://github.com/RikkaApps/Shizuku)
-[![Version](https://img.shields.io/badge/Version-1.30.8-orange.svg)](#)
+[![Version](https://img.shields.io/badge/Version-1.30.9-orange.svg)](#)
 
 ## 📱 概述 (Overview)
 
@@ -20,9 +20,9 @@
 
 ```json
 {
-    "lastUpdate": "AndroidToolKit_1.30.8_25111601",
-    "description": "新增电池信息展示\n界面细节语提示优化\n放开华为设备使用限制",
-    "notice":"已推送v1.30.8，推荐更新！"
+    "lastUpdate": "AndroidToolKit_1.30.9_25111602",
+    "description": "新增电池信息展示\n双开应用支持自定义id空间",
+    "notice":"已推送v1.30.9，推荐更新！"
 }
 ```
 
@@ -30,10 +30,14 @@
 
 ## 更新日志 (Changelog)
 
+### v1.30.9 (2025-11-16)
+
+- 放开华为设备使用限制
+- 新增电池信息展示
+- 双开应用支持自定义id空间
+
 ### v1.30.8 (2025-11-08)
 
-- 新增电池信息展示
-- 放开华为设备使用限制
 - 新增经典主题配色
 - 关于页面弹窗优化
 - 重绘各项功能图标
