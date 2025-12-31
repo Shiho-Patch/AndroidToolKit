@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- 简约镂空的SN参数图标 - 序列号卡片 -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M20,4L4,4C2.9,4 2,4.9 2,6L2,18C2,19.1 2.9,20 4,20L20,20C21.1,20 22,19.1 22,18L22,6C22,4.9 21.1,4 20,4ZM20,18L4,18L4,6L20,6L20,18ZM6,9L6,11L8,11L8,9L6,9ZM6,13L6,15L8,15L8,13L6,13ZM10,9L10,11L18,11L18,9L10,9ZM10,13L10,15L16,15L16,13L10,13Z"/>
+</vector>
+

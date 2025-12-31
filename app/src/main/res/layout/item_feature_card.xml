@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp"
+    app:strokeWidth="0dp"
+    app:cardBackgroundColor="?colorSurfaceContainerHigh"
+    android:clickable="true"
+    android:focusable="true"
+    app:rippleColor="?colorRipple">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:minHeight="100dp">
+
+        <!-- 图标 -->
+        <ImageView
+            android:id="@+id/iv_feature_icon"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_nav_settings_new"
+            android:tint="?colorPrimary"
+            android:layout_marginBottom="12dp" />
+
+        <!-- 标题 -->
+        <TextView
+            android:id="@+id/tv_feature_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="主题"
+            android:textAppearance="?attr/textAppearanceBodyLarge"
+            android:textColor="?colorOnSurface"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <!-- 描述 -->
+        <TextView
+            android:id="@+id/tv_feature_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="你的设备，你的风格"
+            android:textAppearance="?attr/textAppearanceBodyMedium"
+            android:textColor="?colorOnSurfaceVariant"
+            android:maxLines="3"
+            android:ellipsize="end" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

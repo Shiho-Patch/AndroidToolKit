@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- 极简镂空状态栏图标 - 手机顶部状态栏 -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M17,1L7,1C5.9,1 5,1.9 5,3L5,21C5,22.1 5.9,23 7,23L17,23C18.1,23 19,22.1 19,21L19,3C19,1.9 18.1,1 17,1ZM17,19L7,19L7,5L17,5L17,19ZM9,7L15,7L15,9L9,9L9,7Z"/>
+</vector> 

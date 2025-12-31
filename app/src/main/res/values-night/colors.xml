@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Legacy colors for backward compatibility -->
+    <color name="colorOutline">@color/md_theme_dark_outline</color>
+    <color name="colorRippleDark">#33FFFFFF</color>
+    
+    <color name="button_enabled_bg">@color/md_theme_dark_primary</color>
+    <color name="button_disabled_bg">@color/md_theme_dark_error</color>
+    <color name="button_text_color">@color/md_theme_dark_onPrimary</color>
+    
+    <!-- 淡化分割线颜色 -->
+    <color name="divider_color_faded">@color/divider_color_faded_dark</color>
+
+</resources> 

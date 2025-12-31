@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- 圆角矩形容器 + 三个等间距垂直条图标 -->
+    
+    <!-- 圆角矩形容器（pill-like，明显圆角） -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M4,3C3.4,3 3,3.4 3,4L3,20C3,20.6 3.4,21 4,21L20,21C20.6,21 21,20.6 21,20L21,4C21,3.4 20.6,3 20,3L4,3Z"
+        android:strokeMiterLimit="10"/>
+    
+    <!-- 第一个垂直条（左侧） -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M7,6 L7,18"/>
+    
+    <!-- 第二个垂直条（中间） -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12,6 L12,18"/>
+    
+    <!-- 第三个垂直条（右侧） -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M17,6 L17,18"/>
+</vector>

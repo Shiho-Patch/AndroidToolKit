@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- 简约镂空的Shell终端图标 -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M20,4L4,4C2.9,4 2,4.9 2,6L2,18C2,19.1 2.9,20 4,20L20,20C21.1,20 22,19.1 22,18L22,6C22,4.9 21.1,4 20,4ZM20,18L4,18L4,8L20,8L20,18ZM6,10.5L9.5,14L6,17.5L7.5,19L12.5,14L7.5,9L6,10.5ZM13,16L13,18L18,18L18,16L13,16Z"/>
+</vector> 

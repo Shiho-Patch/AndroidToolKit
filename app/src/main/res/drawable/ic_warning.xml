@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- 简约镂空的警告三角形图标 -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M12,2L1,21L23,21L12,2ZM12,5.99L19.53,19L4.47,19L12,5.99ZM11,10L11,14L13,14L13,10L11,10ZM11,16L11,18L13,18L13,16L11,16Z"/>
+</vector>

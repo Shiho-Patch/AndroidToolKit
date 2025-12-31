@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- 简约镂空的终端/开发者选项图标 -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M20,4L4,4C2.9,4 2,4.9 2,6L2,18C2,19.1 2.9,20 4,20L20,20C21.1,20 22,19.1 22,18L22,6C22,4.9 21.1,4 20,4ZM20,18L4,18L4,6L20,6L20,18ZM7,9L11,12L7,15L8.5,16.5L14,12L8.5,7.5L7,9Z"/>
+</vector> 

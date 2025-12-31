@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" 
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+  <path
+      android:fillColor="@color/shortcut_icon_purple"
+      android:pathData="M7,4V2C7,1.45 7.45,1 8,1S9,1.45 9,2V4H15V2C15,1.45 15.45,1 16,1S17,1.45 17,2V4H18C19.1,4 20,4.9 20,6V8H4V6C4,4.9 4.9,4 6,4H7ZM20,10V20C20,21.1 19.1,22 18,22H6C4.9,22 4,21.1 4,20V10H20ZM12,12C10.9,12 10,12.9 10,14S10.9,16 12,16S14,15.1 14,14S13.1,12 12,12Z"/>
+</vector>

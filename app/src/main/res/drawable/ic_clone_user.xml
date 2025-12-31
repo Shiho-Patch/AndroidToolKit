@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <!-- 双开用户空间图标：两个重叠的应用方块，表示双开 -->
+    <!-- 主应用方块（左上） -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M4,4h7v7H4V4z"/>
+    <!-- 重叠的应用方块（右下，表示双开） -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M13,13h7v7h-7v-7z"/>
+    <!-- 重叠区域（表示两个应用重叠） -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M11,11h4v4h-4v-4z"/>
+</vector>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <!-- 横向电池图标 -->
+    <!-- 电池主体外框 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M2,8C2,6.895 2.895,6 4,6H17C18.105,6 19,6.895 19,8V16C19,17.105 18.105,18 17,18H4C2.895,18 2,17.105 2,16V8Z" />
+    <!-- 电池正极头 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M19,10V14H22V10H19Z" />
+    <!-- 电池内部填充 -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M5,9C5,8.448 5.448,8 6,8H14C14.552,8 15,8.448 15,9V15C15,15.552 14.552,16 14,16H6C5.448,16 5,15.552 5,15V9Z" />
+</vector>

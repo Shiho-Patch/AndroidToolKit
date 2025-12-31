@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <group android:translateX="54" android:translateY="54"
+        android:scaleX="1.4"
+        android:scaleY="1.4">
+        
+        <!-- 极简Vivo风格：纯闪电图标 -->
+        <!-- 闪电图标主体 -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M3,-16 L-8,3 L-3,3 L-5,16 L11,-5 L6,-5 Z"/>
+        
+        <!-- 闪电高光效果 -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.35"
+            android:pathData="M2,-16 L1,-16 L-6,3 L-5.5,3 Z"/>
+            
+    </group>
+</vector>

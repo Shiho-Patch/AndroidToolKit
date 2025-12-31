@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="colorRipple" format="color" />
+    
+    <!-- Material You 动态颜色属性 -->
+    <attr name="colorSurfaceContainerLowest" format="color" />
+    <attr name="colorSurfaceContainerLow" format="color" />
+    <attr name="colorSurfaceContainer" format="color" />
+    <attr name="colorSurfaceContainerHigh" format="color" />
+    <attr name="colorSurfaceContainerHighest" format="color" />
+    <attr name="colorPrimaryInverse" format="color" />
+    
+    <!-- 自定义 Toolbar 高度 -->
+    <attr name="customToolbarHeight" format="dimension" />
+    
+    <!-- 图标着色颜色 - 用于在经典主题下显示黑色图标，其他主题显示主题色 -->
+    <attr name="iconTintColor" format="color" />
+</resources> 

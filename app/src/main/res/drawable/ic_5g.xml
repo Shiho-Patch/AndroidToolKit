@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- 信号强度图标：四个垂直条形，从左到右逐渐变高 -->
+    <!-- 第一个条形（最短） -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M4,18 L6,18 L6,20 L4,20 Z"/>
+    <!-- 第二个条形（稍高） -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M7,16 L9,16 L9,20 L7,20 Z"/>
+    <!-- 第三个条形（更高） -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M10,12 L12,12 L12,20 L10,20 Z"/>
+    <!-- 第四个条形（最高） -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M13,8 L15,8 L15,20 L13,20 Z"/>
+</vector>
+

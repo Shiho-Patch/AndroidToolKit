@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- 简约镂空的主题模式图标 - 半日半月 -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M12,2L12,22C17.52,22 22,17.52 22,12C22,6.48 17.52,2 12,2ZM12,4.03C16.39,4.26 19.74,7.87 19.74,12.23C19.74,16.59 16.39,20.2 12,20.43L12,4.03ZM6.76,4.84L4.96,3.05L3.55,4.46L5.34,6.25L6.76,4.84ZM4,10.5L1,10.5L1,13.5L4,13.5L4,10.5ZM6.25,17.75L4.46,19.54L5.87,20.95L7.66,19.16L6.25,17.75Z"/>
+</vector>

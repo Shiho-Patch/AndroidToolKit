@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- 关机图标 -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M13,3H11V13H13V3M17.83,5.17L16.41,6.59C18.05,7.91 19,9.84 19,12C19,16.42 15.42,20 11,20C6.58,20 3,16.42 3,12C3,9.84 3.95,7.91 5.59,6.59L4.17,5.17C2.23,6.81 1,9.26 1,12C1,17.52 5.48,22 11,22C16.52,22 21,17.52 21,12C21,9.26 19.77,6.81 17.83,5.17Z"/>
+</vector>

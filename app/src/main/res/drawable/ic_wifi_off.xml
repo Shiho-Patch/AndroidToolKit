@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+  <path
+      android:fillColor="@color/shortcut_icon_purple"
+      android:pathData="M4.93,2.93C3.12,4.74 2,7.24 2,10s1.12,5.26 2.93,7.07L6.34,15.66C5.22,14.54 4.5,12.38 4.5,10s0.72,-4.54 1.84,-5.66L4.93,2.93zM19.07,2.93l-1.41,1.41C18.78,5.46 19.5,7.62 19.5,10s-0.72,4.54 -1.84,5.66l1.41,1.41C20.88,15.26 22,12.76 22,10S20.88,4.74 19.07,2.93z"/>
+  <path
+      android:fillColor="@color/shortcut_icon_purple"
+      android:pathData="M7.76,6.76C6.67,7.85 6,9.35 6,11s0.67,3.15 1.76,4.24l1.41,-1.41C8.45,13.11 8,12.11 8,11s0.45,-2.11 1.17,-2.83L7.76,6.76zM16.24,6.76l-1.41,1.41C15.55,8.89 16,9.89 16,11s-0.45,2.11 -1.17,2.83l1.41,1.41C17.33,14.15 18,12.65 18,11S17.33,7.85 16.24,6.76z"/>
+  <path
+      android:fillColor="@color/shortcut_icon_purple"
+      android:pathData="M12,13m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"/>
+</vector>

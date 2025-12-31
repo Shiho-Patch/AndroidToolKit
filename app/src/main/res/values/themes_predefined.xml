@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 预定义主题样式 - Material Design 3 优化版本 -->
+    
+    <!-- 紫霞主题 - 优雅紫色如同天边霞光 -->
+    <style name="Theme.Androidtoolkit.Purple" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF6750A4</item>
+        <item name="colorOnPrimary">#FFFFFFFF</item>
+        <item name="colorPrimaryContainer">#FFEADDFF</item>
+        <item name="colorOnPrimaryContainer">#FF21005D</item>
+        <item name="colorSecondary">#FF625B71</item>
+        <item name="colorOnSecondary">#FFFFFFFF</item>
+        <item name="colorSecondaryContainer">#FFE8DEF8</item>
+        <item name="colorOnSecondaryContainer">#FF1D192B</item>
+        <item name="colorTertiary">#FF7D5260</item>
+        <item name="colorOnTertiary">#FFFFFFFF</item>
+        <item name="colorTertiaryContainer">#FFFFD8E4</item>
+        <item name="colorOnTertiaryContainer">#FF31111D</item>
+        <item name="colorError">#FFBA1A1A</item>
+        <item name="colorOnError">#FFFFFFFF</item>
+        <item name="colorErrorContainer">#FFFFDAD6</item>
+        <item name="colorOnErrorContainer">#FF410002</item>
+        <item name="colorSurfaceVariant">#FFE7E0EC</item>
+        <item name="colorOnSurfaceVariant">#FF49454F</item>
+        <item name="colorOutline">#FF79747E</item>
+        <item name="colorOutlineVariant">#FFCAC4D0</item>
+        <item name="colorSurfaceDim">#FFDDD8E1</item>
+        <item name="colorSurfaceBright">#FFFEF7FF</item>
+        <item name="colorSurfaceContainerLowest">#FFFFFFFF</item>
+        <item name="colorSurfaceContainerLow">#FFF7F2FA</item>
+        <item name="colorSurfaceContainer">#FFF1ECF4</item>
+        <item name="colorSurfaceContainerHigh">#FFECE6F0</item>
+        <item name="colorSurfaceContainerHighest">#FFE6E0E9</item>
+        <item name="android:statusBarColor">?attr/colorSurfaceContainer</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:colorBackground">@color/md_theme_light_background</item>
+        <item name="colorSurface">@color/md_theme_light_surface</item>
+        <item name="colorOnSurface">@color/md_theme_light_onSurface</item>
+        <item name="iconTintColor">?attr/colorPrimary</item>
+    </style>
+    
+    <!-- 枫叶主题 - 温暖红色如同秋日枫叶 -->
+    <style name="Theme.Androidtoolkit.Red" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#FFD32F2F</item>
+        <item name="colorOnPrimary">#FFFFFFFF</item>
+        <item name="colorPrimaryContainer">#FFFFDDDD</item>
+        <item name="colorOnPrimaryContainer">#FF410002</item>
+        <item name="colorSecondary">#FF8F4A47</item>
+        <item name="colorOnSecondary">#FFFFFFFF</item>
+        <item name="colorSecondaryContainer">#FFFFDDDD</item>
+        <item name="colorOnSecondaryContainer">#FF2C0D0E</item>
+        <item name="colorTertiary">#FF6D4C41</item>
+        <item name="colorOnTertiary">#FFFFFFFF</item>
+        <item name="colorTertiaryContainer">#FFF5E6E3</item>
+        <item name="colorOnTertiaryContainer">#FF271916</item>
+        <item name="colorError">#FFBA1A1A</item>
+        <item name="colorOnError">#FFFFFFFF</item>
+        <item name="colorErrorContainer">#FFFFDAD6</item>
+        <item name="colorOnErrorContainer">#FF410002</item>
+        <item name="colorSurfaceVariant">#FFF5DEDF</item>
+        <item name="colorOnSurfaceVariant">#FF534344</item>
+        <item name="colorOutline">#FF857374</item>
+        <item name="colorOutlineVariant">#FFD8C2C4</item>
+        <item name="colorSurfaceDim">#FFE8D6D6</item>
+        <item name="colorSurfaceBright">#FFFFF8F8</item>
+        <item name="colorSurfaceContainerLowest">#FFFFFFFF</item>
+        <item name="colorSurfaceContainerLow">#FFFEF1F1</item>
+        <item name="colorSurfaceContainer">#FFF8EBEB</item>
+        <item name="colorSurfaceContainerHigh">#FFF2E5E5</item>
+        <item name="colorSurfaceContainerHighest">#FFEDE0E0</item>
+        <item name="android:statusBarColor">?attr/colorSurfaceContainer</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:colorBackground">@color/md_theme_light_background</item>
+        <item name="colorSurface">@color/md_theme_light_surface</item>
+        <item name="colorOnSurface">@color/md_theme_light_onSurface</item>
+        <item name="iconTintColor">?attr/colorPrimary</item>
+    </style>
+    
+    <!-- 青瓷主题 - 清新青绿如同中国传统青瓷 -->
+    <style name="Theme.Androidtoolkit.Teal" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF006A6B</item>
+        <item name="colorOnPrimary">#FFFFFFFF</item>
+        <item name="colorPrimaryContainer">#FF4FD8DA</item>
+        <item name="colorOnPrimaryContainer">#FF002020</item>
+        <item name="colorSecondary">#FF4A6363</item>
+        <item name="colorOnSecondary">#FFFFFFFF</item>
+        <item name="colorSecondaryContainer">#FFCCE8E7</item>
+        <item name="colorOnSecondaryContainer">#FF051F1F</item>
+        <item name="colorTertiary">#FF4E6578</item>
+        <item name="colorOnTertiary">#FFFFFFFF</item>
+        <item name="colorTertiaryContainer">#FFD5E4FF</item>
+        <item name="colorOnTertiaryContainer">#FF0A2032</item>
+        <item name="colorError">#FFBA1A1A</item>
+        <item name="colorOnError">#FFFFFFFF</item>
+        <item name="colorErrorContainer">#FFFFDAD6</item>
+        <item name="colorOnErrorContainer">#FF410002</item>
+        <item name="colorSurfaceVariant">#FFDAE5E2</item>
+        <item name="colorOnSurfaceVariant">#FF3F4947</item>
+        <item name="colorOutline">#FF6F7977</item>
+        <item name="colorOutlineVariant">#FFBEC9C6</item>
+        <item name="colorSurfaceDim">#FFD5DBD9</item>
+        <item name="colorSurfaceBright">#FFF5FBFA</item>
+        <item name="colorSurfaceContainerLowest">#FFFFFFFF</item>
+        <item name="colorSurfaceContainerLow">#FFEFF5F4</item>
+        <item name="colorSurfaceContainer">#FFE9EFED</item>
+        <item name="colorSurfaceContainerHigh">#FFE3E9E7</item>
+        <item name="colorSurfaceContainerHighest">#FFDDE4E2</item>
+        <item name="android:statusBarColor">?attr/colorSurfaceContainer</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:colorBackground">@color/md_theme_light_background</item>
+        <item name="colorSurface">@color/md_theme_light_surface</item>
+        <item name="colorOnSurface">@color/md_theme_light_onSurface</item>
+        <item name="iconTintColor">?attr/colorPrimary</item>
+    </style>
+
+
+    <!-- 经典主题 - 黑白灰极简风格，深灰图标配白色卡片与极浅灰背景，主题色为蓝色 -->
+    <style name="Theme.Androidtoolkit.GrayWhite" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF0F76FF</item>
+        <item name="colorOnPrimary">#FFFFFFFF</item>
+        <item name="colorPrimaryContainer">#FFE3F2FD</item>
+        <item name="colorOnPrimaryContainer">#FF003A8C</item>
+        <item name="colorSecondary">#FF424242</item>
+        <item name="colorOnSecondary">#FFFFFFFF</item>
+        <item name="colorSecondaryContainer">#FFFFFFFF</item>
+        <item name="colorOnSecondaryContainer">#FF171925</item>
+        <item name="colorTertiary">#FF616161</item>
+        <item name="colorOnTertiary">#FFFFFFFF</item>
+        <item name="colorTertiaryContainer">#FFFFFFFF</item>
+        <item name="colorOnTertiaryContainer">#FF424242</item>
+        <item name="colorError">#FFBA1A1A</item>
+        <item name="colorOnError">#FFFFFFFF</item>
+        <item name="colorErrorContainer">#FFFFDAD6</item>
+        <item name="colorOnErrorContainer">#FF410002</item>
+        <!-- 所有表面变体都使用白色 -->
+        <item name="colorSurfaceVariant">#FFFFFFFF</item>
+        <item name="colorOnSurfaceVariant">#FF171925</item>
+        <item name="colorOutline">#FFBDBDBD</item>
+        <item name="colorOutlineVariant">#FFE0E0E0</item>
+        <item name="colorSurfaceDim">#FFFFFFFF</item>
+        <item name="colorSurfaceBright">#FFFFFFFF</item>
+        <!-- 所有卡片和列表项背景为纯白色 -->
+        <item name="colorSurfaceContainerLowest">#FFFFFFFF</item>
+        <item name="colorSurfaceContainerLow">#FFFFFFFF</item>
+        <item name="colorSurfaceContainer">#FFFFFFFF</item>
+        <item name="colorSurfaceContainerHigh">#FFFFFFFF</item>
+        <item name="colorSurfaceContainerHighest">#FFFFFFFF</item>
+        <item name="android:statusBarColor">#FFFFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <!-- 大页面背景为浅灰色，形成对比 -->
+        <item name="android:colorBackground">#FFF3F3F3</item>
+        <item name="colorSurface">#FFF3F3F3</item>
+        <item name="colorOnSurface">#FF15161A</item>
+        <!-- 经典主题下图标使用黑色 -->
+        <item name="iconTintColor">?attr/colorOnSurface</item>
+    </style>
+
+</resources>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_extra_features">
+
+    <fragment
+        android:id="@+id/nav_base_info"
+        android:name="dev.xw.androidtoolkit.BaseInfoFragment"
+        android:label="信息" />
+
+    <fragment
+        android:id="@+id/nav_extra_features"
+        android:name="dev.xw.androidtoolkit.ExtraFeaturesFragment"
+        android:label="功能">
+        
+        <action
+            android:id="@+id/action_nav_extra_features_to_deviceInfoFragment"
+            app:destination="@id/deviceInfoFragment"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+            
+        <action
+            android:id="@+id/action_nav_extra_features_to_appManagerFragment"
+            app:destination="@id/appManagerFragment"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+            
+        <action
+            android:id="@+id/action_nav_extra_features_to_shizukuExecutorFragment"
+            app:destination="@id/shizukuExecutorFragment"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+            
+        <action
+            android:id="@+id/action_nav_extra_features_to_wifiPasswordFragment"
+            app:destination="@id/wifiPasswordFragment"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_app_setting"
+        android:name="dev.xw.androidtoolkit.AppSettingFragment"
+        android:label="设置" />
+
+    <fragment
+        android:id="@+id/deviceInfoFragment"
+        android:name="dev.xw.androidtoolkit.DeviceInfoFragment"
+        android:label="系统属性">
+        <action
+            android:id="@+id/action_deviceInfoFragment_to_nav_extra_features"
+            app:destination="@id/nav_extra_features"
+            app:popUpTo="@id/nav_extra_features"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/appManagerFragment"
+        android:name="dev.xw.androidtoolkit.AppManagerFragment"
+        android:label="APP管理">
+        <action
+            android:id="@+id/action_appManagerFragment_to_nav_extra_features"
+            app:destination="@id/nav_extra_features"
+            app:popUpTo="@id/nav_extra_features"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_appManagerFragment_to_appSettingFragment"
+            app:destination="@id/nav_app_setting"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/shizukuExecutorFragment"
+        android:name="dev.xw.androidtoolkit.ShizukuExecutorFragment"
+        android:label="Shizuku执行器">
+        <action
+            android:id="@+id/action_shizukuExecutorFragment_to_nav_extra_features"
+            app:destination="@id/nav_extra_features"
+            app:popUpTo="@id/nav_extra_features"
+            app:popUpToInclusive="true" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/wifiPasswordFragment"
+        android:name="dev.xw.androidtoolkit.WifiPasswordFragment"
+        android:label="WiFi密码查看">
+        <action
+            android:id="@+id/action_wifiPasswordFragment_to_nav_extra_features"
+            app:destination="@id/nav_extra_features"
+            app:popUpTo="@id/nav_extra_features"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+
+
+</navigation> 

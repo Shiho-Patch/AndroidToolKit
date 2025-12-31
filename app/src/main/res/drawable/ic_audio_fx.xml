@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <!-- 简约镂空的音效均衡器图标 -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M10,20L10,4L8,4L8,20L10,20ZM6,20L6,12L4,12L4,20L6,20ZM14,9L14,20L16,20L16,9L14,9ZM20,4L18,4L18,20L20,20L20,4Z"/>
+</vector>
+

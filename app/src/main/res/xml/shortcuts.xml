@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- APP管理快捷方式 -->
+    <shortcut
+        android:shortcutId="app_manager"
+        android:enabled="true"
+        android:icon="@drawable/ic_apps"
+        android:shortcutShortLabel="@string/shortcut_appmanager_short">
+        
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="${applicationId}"
+            android:targetClass="dev.xw.androidtoolkit.MainActivity"
+            android:data="androidtoolkit://appmanager" />
+            
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+    
+    <!-- 快速命令快捷方式 -->
+    <shortcut
+        android:shortcutId="quick_command"
+        android:enabled="true"
+        android:icon="@drawable/ic_shell"
+        android:shortcutShortLabel="@string/shortcut_command_short">
+        
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="${applicationId}"
+            android:targetClass="dev.xw.androidtoolkit.MainActivity"
+            android:data="androidtoolkit://quickcommand" />
+            
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+    
+    <!-- 后台样式修改快捷方式 -->
+    <shortcut
+        android:shortcutId="background_style"
+        android:enabled="true"
+        android:icon="@drawable/ic_background_customize"
+        android:shortcutShortLabel="@string/shortcut_background_style_short">
+        
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="${applicationId}"
+            android:targetClass="dev.xw.androidtoolkit.MainActivity"
+            android:data="androidtoolkit://backgroundstyle" />
+            
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+    
+    <!-- 开发者选项快捷方式 -->
+    <shortcut
+        android:shortcutId="developer_options"
+        android:enabled="true"
+        android:icon="@drawable/ic_terminal"
+        android:shortcutShortLabel="@string/shortcut_developer_short">
+        
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="${applicationId}"
+            android:targetClass="dev.xw.androidtoolkit.MainActivity"
+            android:data="androidtoolkit://developeroptions" />
+            
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+
+</shortcuts> 

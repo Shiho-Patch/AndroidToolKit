@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginBottom="12dp">
+    
+    <TextView
+        android:id="@+id/tv_field_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="字段标签"
+        android:textAppearance="?attr/textAppearanceBodySmall"
+        android:textColor="?colorOnSurfaceVariant"
+        android:layout_marginBottom="2dp" />
+    
+    <TextView
+        android:id="@+id/tv_field_value"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="--"
+        android:textAppearance="?attr/textAppearanceBodyLarge"
+        android:textColor="?colorOnSurface"
+        android:textStyle="bold"
+        android:singleLine="true"
+        android:ellipsize="end" />
+
+</LinearLayout>
