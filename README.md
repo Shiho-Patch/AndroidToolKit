@@ -2,7 +2,7 @@
 
 [![Android](https://img.shields.io/badge/Android-10.0%2B-green.svg)](https://developer.android.com)
 [![Shizuku](https://img.shields.io/badge/Shizuku-v11%2B-blue.svg)](https://github.com/RikkaApps/Shizuku)
-[![Version](https://img.shields.io/badge/Version-1.31.0-orange.svg)](#)
+[![Version](https://img.shields.io/badge/Version-1.31.1-orange.svg)](#)
 
 ## 📱 概述 (Overview)
 
@@ -20,8 +20,8 @@
 
 ```json
 {
-    "lastUpdate": "AndroidToolKit_1.31.0_25123101",
-    "description": "元旦版本，无新功能，仅修复已知问题",
+    "lastUpdate": "AndroidToolKit_1.31.1_26011401",
+    "description": "新增APP启动页配置项",
     "notice":"新年快乐！项目已完全开源，可前往“设置-关于应用-Git仓库”查看源码"
 }
 ```
@@ -29,6 +29,10 @@
 请查看 [releases](releases) 目录
 
 ## 更新日志 (Changelog)
+
+### v1.31.1 (2026-01-14)
+
+- 新增APP启动页配置项
 
 ### v1.31.0 (2025-12-31)
 
